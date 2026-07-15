@@ -114,7 +114,7 @@ metafile = true
 
 [[files]]
 file = "mods/classic-beds-pw.toml"
-hash = "3cd74402375064cfcb42e19add1d9d048df4a9b8670f89b515dee478a4e6fc3b"
+hash = "080ef3ed6f1f64a5f20f359a947e498865d90c2512063e7359be387ddca03e6b"
 metafile = true
 
 [[files]]
@@ -248,11 +248,6 @@ hash = "fa3e6df3d222c94014c840673aa92455210d404eadceb05dd5ab3ae5a3eab6db"
 metafile = true
 
 [[files]]
-file = "mods/midnightcontrols.pw.toml"
-hash = "59880edf2ff8f468a164d60235c094e7765624d227ecaa2a4e2c7af9f5ac794a"
-metafile = true
-
-[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "1a8d8865ba726baf4f953f30737257d78a7c3529795f0b76fa67b90ab5038555"
 metafile = true
@@ -339,7 +334,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "723a13737a51aa682f385ede7e4bfa925b1dfb435436ab2f69dc25c4be1b2c04"
+hash = "6747f2e71e6d9ae5b6c4aea899f6af5fbbb612aac8c9bbb45990463826af3398"
 metafile = true
 
 [[files]]

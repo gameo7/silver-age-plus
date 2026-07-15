@@ -114,7 +114,7 @@ metafile = true
 
 [[files]]
 file = "mods/classic-beds-pw.toml"
-hash = "3cd74402375064cfcb42e19add1d9d048df4a9b8670f89b515dee478a4e6fc3b"
+hash = "080ef3ed6f1f64a5f20f359a947e498865d90c2512063e7359be387ddca03e6b"
 metafile = true
 
 [[files]]
@@ -305,11 +305,6 @@ metafile = true
 [[files]]
 file = "mods/rrls.pw.toml"
 hash = "058d15d95d7d43065609bc787422197246a6566a85ff92e622fcedb231b715ef"
-metafile = true
-
-[[files]]
-file = "mods/scalablelux.pw.toml"
-hash = "645be5d20d755e83c986014b768abbf473d3bf31da5dcd197af63c8b200cc141"
 metafile = true
 
 [[files]]
