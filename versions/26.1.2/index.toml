@@ -38,7 +38,7 @@ hash = "d1151ee0b7aa54a262ade99ba45014b32bf8774a90040f0b65c733d9ab9e2258"
 
 [[files]]
 file = "config/isxander-main-menu-credits.json"
-hash = "bc5d54c6ff16b51beaaa28871246a6bbf24e3e90289bddbba39d09074d212b59"
+hash = "06b18a0430de8c63bfd3cb0a34b03048f5580fb539100ea4958dbaf2f98e2cf2"
 
 [[files]]
 file = "config/lambdynlights.toml"
@@ -66,7 +66,7 @@ hash = "cd48fc90d7a7418c26f4e30381700ddc0bf8b564a5c33af7df22e4f9c705184d"
 
 [[files]]
 file = "config/rrls.toml"
-hash = "1c2106c516701c9d10ba6311c92096d73d7b2ce6bdf410fc5a008c3faa7e6c89"
+hash = "9f2e3cc1cd587fd9de6fd4a068e4c247fde401d3fc6fd9a0da36627ddc5611a3"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -89,16 +89,12 @@ file = "config/zoomify.json"
 hash = "536b47361a7630806b205cf28e0370abc9707b6d1a3e14444d9326135ed759e0"
 
 [[files]]
-file = "datapacks/ClassicBeds 1.21.zip"
-hash = "0e3d5973ab7cb6584ba792565d98e902248450299c64a02df49a7d95a160a581"
-
-[[files]]
 file = "icon.png"
 hash = "317d549c8873e1d46ca464abf8ba2a0feea9d1e2d745e3c60568d665caec6851"
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "3a7f685358fe4eda8dc265f2d350c05e2cbc8c7a661e1d9676e72a02bc044a2b"
+hash = "0c94b140dccea365fa891c21c89715c2e87554c98394f6126ff73c4fa045f650"
 metafile = true
 
 [[files]]
@@ -113,7 +109,12 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "298bb7ba6652ce3664375e597c4a2e54510e840d22ac656fefc36096335c9202"
+hash = "8ea78f8b4d5429e18848d02c5ab951a5af0ad88108f580b1fb71d715d642d15e"
+metafile = true
+
+[[files]]
+file = "mods/classic-beds-pw.toml"
+hash = "3cd74402375064cfcb42e19add1d9d048df4a9b8670f89b515dee478a4e6fc3b"
 metafile = true
 
 [[files]]
@@ -143,7 +144,7 @@ metafile = true
 
 [[files]]
 file = "mods/disableinsecurechattoast.pw.toml"
-hash = "fbd39adfdb18c08a5b263ee680cd3fe82a280f797ac069bf34b945067656e77a"
+hash = "44426791e9eb31612edfaa426e20be84668b83e46ff0497e1202d8a60aa78708"
 metafile = true
 
 [[files]]
@@ -168,12 +169,12 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "cab10ce7de1bd313d5dc6753f402f1123ff7571373ef185675c862e7cbf4369e"
+hash = "3dda058a34855fad435a3882adc0af253b5a3e0212349ab882bddc7155d34c86"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "9d37d326d9557fdd25c97d72ac1bbd1e74c524aa5dca437a91d0de645dff6545"
+hash = "2a760e528bf27c3eb4ae7c06200d91ee9c2849295addaa2add05495c7dee9528"
 metafile = true
 
 [[files]]
@@ -213,12 +214,12 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "d9f54bcf75d036c25ebe636abb7ffa7c2d21c3601fec13b0fa2cc8916120affa"
+hash = "59d8a7808f69deae5bc1c17ed2db6c28cb231398681f6f7902ae7e92da229e1a"
 metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "51fa2c64e9cf2d5558a2f1e575960a0a9f9f27f73486d0d679c2bc695eb11026"
+hash = "41c95eea2813a8fe923ef8033f084cb264c610f549c97bb58db64734c9703c0c"
 metafile = true
 
 [[files]]
@@ -258,12 +259,12 @@ metafile = true
 
 [[files]]
 file = "mods/moderner-beta.pw.toml"
-hash = "d1fb484a1fcf6341cacd75f673022ae7773f7caef82e01f17eae6a2dec8992a4"
+hash = "9cdc3a6b25c55887807c3deaee7ca64813c2b9a0d5e331af25c92a86df662fa0"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "42583eed7ccb599f10285e721c25bf3c8858ef7e0eb8e22aa8bf64a08d98a280"
+hash = "137f9f7268efee46f378498be772d7828ac77ba239294c7051a782c9f0ee56ae"
 metafile = true
 
 [[files]]
@@ -293,12 +294,12 @@ metafile = true
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "ced0610f51ea6751d879e9730b26ee9e72f8364bf2c34f55c7e58a4d4152e5fd"
+hash = "8445070cb77093b7e6537e687c2774bcca50bc32f753d47fc04f8d5f2534b432"
 metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "ebe917fde984b2b44139c02c36886452d529989677a0639c21688290c00a1d67"
+hash = "6a487f3191e67284ec51e3c884d6fe30eac1cec120869c690d6eccc2db9dfc39"
 metafile = true
 
 [[files]]
@@ -328,7 +329,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "546965f1ab52fc464c51e36c52305fef231837c22454d22447b8423e379502cd"
+hash = "76f0c3b0f97c781fab964ec383b5031d780814e63abe7c456354187deaafaae2"
 metafile = true
 
 [[files]]
@@ -338,7 +339,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "e5278cc1dcda4fe789eaf05318fa5885f9f3412685f8ac231fe9a395409089e0"
+hash = "c75f5e9a285cf6195065ba85e73081990f990de6efc7e2262a6eafe12d3dc277"
 metafile = true
 
 [[files]]
@@ -363,7 +364,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "daac84682129426cedde7c0bc2eae86be9aeb0c3b2ea07f6d6c47107a85bacd2"
+hash = "0d3f6fcab437b0e191affeaf1e8a26c26bfcc09f4b12853376dc56f295d369b2"
 
 [[files]]
 file = "resourcepacks/Silver Age+ Patches.zip"

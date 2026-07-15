@@ -3,7 +3,7 @@
     "top_left": [],
     "top_right": [],
     "bottom_left": [ {
-		"text": "Silver Age+ v1.0 by gameo7",
+		"text": "Silver Age+ v1.1 by gameo7",
 			"click_event": {
 				"action": "open_url",
 				"url": "https://modrinth.com/modpack/silver-age+" } }
@@ -15,7 +15,7 @@
     "top_left": [],
     "top_right": [],
     "bottom_left": [ {
-		"text": "§7Silver Age+ v1.0 by gameo7",
+		"text": "§7Silver Age+ v1.1 by gameo7",
 			"click_event": {
 				"action": "open_url",
 				"url": "https://modrinth.com/modpack/silver-age+" } }

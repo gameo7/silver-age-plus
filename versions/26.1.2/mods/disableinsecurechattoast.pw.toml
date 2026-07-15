@@ -1,13 +1,13 @@
 name = "Disable Insecure Chat Toast"
-filename = "DisableInsecureChatToast-mc26.1-1.1.0.jar"
+filename = "disableinsecurechattoast-fabric-mc26.1-1.2.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/i090SePT/versions/eeClCXZS/DisableInsecureChatToast-mc26.1-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/i090SePT/versions/sJ9DDJMf/disableinsecurechattoast-fabric-mc26.1-1.2.0.jar"
 hash-format = "sha512"
-hash = "fc62e9bfa194631c80d5dc8dd6f54955aeb7d30cebf0696e1957472835f44891ada5964dfd8b84aa4f39eb5fd69c92fe530a0f29f423a79e3f9568965e3d7166"
+hash = "cb6b14799c74f41e8d9a6cddc97fce6e39b5073a09e325fdd887c134446e51534dff49e91ec21840421cd68c0f5f38866a92e5c5d092568d007979895eaab862"
 
 [update]
 [update.modrinth]
 mod-id = "i090SePT"
-version = "eeClCXZS"
+version = "sJ9DDJMf"

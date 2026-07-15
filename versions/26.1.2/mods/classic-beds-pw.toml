@@ -1,0 +1,8 @@
+name = "Classic Beds"
+filename = "ClassicBeds_1.0+mc26.1.jar"
+side = "client"
+
+[download]
+url = "https://github.com/gameo7/classic-beds-datapack/releases/download/26.1/ClassicBeds_1.0+mc26.1.jar"
+hash-format = "sha256"
+hash = "807fa0884c9bfa1e9597859ba36e81aef243a5a61e07f815d101ed31e7a3ca29"

@@ -1,12 +1,12 @@
 name = "Silver Age+"
 author = "gameo7"
-version = "1.0.0+mc1.21.11"
+version = "1.1.0+mc1.21.11"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "59774cc9dcecb6f58ce0be7492f8cd6087fdba4a596709aee1ce1fdd23425337"
+hash = "4ceb49901f2ab896b03759648eb9d3ddcd941bb8d46406f8bf6e2bc3f879e25b"
 
 [versions]
 fabric = "0.19.3"
