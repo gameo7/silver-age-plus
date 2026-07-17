@@ -1,0 +1,5 @@
+{
+  "fullscreenMode": "BORDERLESS",
+  "preferredFullscreenMode": "BORDERLESS",
+  "borderlessFullscreenType": "windows:windowed"
+}
