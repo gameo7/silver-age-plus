@@ -1,0 +1,5 @@
+{
+  "moderner_beta:config/miscellaneous": {
+    "defaultSettingsPreset": "moderner_beta:release_1_6_4"
+  }
+}
